@@ -1,1 +1,10 @@
-
+spring:
+  datasource:
+    url: jdbc:h2:mem:licdb
+    username: sa
+    password:
+  jpa:
+    hibernate:
+      ddl-auto: update
+example:
+  property: "Hello from Config Server!"
